@@ -4,6 +4,7 @@ import "./globals.css";
 import Appbar from "@/components/common/appbar";
 import Navbar from "@/components/common/navbar";
 import { ThemeProvider } from "@/components/provider/theme-provider";
+import { QueryProvider } from "@/components/provider/query-provider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -30,16 +31,18 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange
-        >
-          <Appbar />
-          <Navbar />
-          <div className="px-6 py-2">{children}</div>
-        </ThemeProvider>
+        <QueryProvider>
+          <ThemeProvider
+            attribute="class"
+            defaultTheme="system"
+            enableSystem
+            disableTransitionOnChange
+          >
+            <Appbar />
+            <Navbar />
+            <div className="px-6 py-2">{children}</div>
+          </ThemeProvider>
+        </QueryProvider>
       </body>
     </html>
   );
