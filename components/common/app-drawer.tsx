@@ -1,27 +1,13 @@
 "use client";
 
 import * as React from "react";
-import {
-  ArrowLeft,
-  ArrowRightLeft,
-  Bell,
-  ChevronLeft,
-  ChevronRight,
-  Cross,
-  Globe,
-  Menu,
-  Minus,
-  Plus,
-  X,
-} from "lucide-react";
+import { Bell, Globe, Menu, X } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import {
   Drawer,
   DrawerClose,
   DrawerContent,
-  DrawerDescription,
-  DrawerFooter,
   DrawerHeader,
   DrawerTitle,
   DrawerTrigger,
@@ -30,6 +16,7 @@ import AvatarWithLabel from "../ui/avatar-with-label";
 import AppSearchInput from "./app-search-input";
 import { Badge } from "../ui/badge";
 import { ThemeButton } from "./theme-button";
+import NavMenu from "./nav-menu";
 
 const AppDrawer = () => {
   const [goal, setGoal] = React.useState(350);
@@ -46,31 +33,35 @@ const AppDrawer = () => {
         </Button>
       </DrawerTrigger>
       <DrawerContent>
-        <div className="flex flex-col gap-2  p-4 pb-0">
-          <div className="flex items-center gap-2">
-            <div className="w-full flex items-center gap-2">
-              <Button variant="outline" className="rounded-lg">
-                <Globe /> US
-              </Button>
-              <Button
-                variant="outline"
-                size="icon"
-                className="rounded-lg relative"
-              >
-                <Badge
-                  className="absolute -top-2 -right-2"
-                  variant="destructive"
+        <DrawerHeader>
+          <DrawerTitle>
+            <div className="flex items-center gap-2">
+              <div className="w-full flex items-center gap-2">
+                <Button variant="outline" className="rounded-lg">
+                  <Globe /> US
+                </Button>
+                <Button
+                  variant="outline"
+                  size="icon"
+                  className="rounded-lg relative"
                 >
-                  5
-                </Badge>
-                <Bell fill="black" />
-              </Button>
-              <ThemeButton />
+                  <Badge
+                    className="absolute -top-2 -right-2"
+                    variant="destructive"
+                  >
+                    5
+                  </Badge>
+                  <Bell fill="black" />
+                </Button>
+                <ThemeButton />
+              </div>
+              <DrawerClose className="max-w-max">
+                <X />
+              </DrawerClose>
             </div>
-            <DrawerClose className="max-w-max">
-              <X />
-            </DrawerClose>
-          </div>
+          </DrawerTitle>
+        </DrawerHeader>
+        <div className="w-full flex flex-col gap-2 px-4 pb-0 ">
           <AvatarWithLabel
             name="Gerardo Malasig"
             subtitle="test"
@@ -78,6 +69,7 @@ const AppDrawer = () => {
             loading={false}
           />
           <AppSearchInput />
+          <NavMenu />
         </div>
       </DrawerContent>
     </Drawer>

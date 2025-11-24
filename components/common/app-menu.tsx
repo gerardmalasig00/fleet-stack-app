@@ -4,12 +4,15 @@ import { Bell, Globe } from "lucide-react";
 import { Badge } from "../ui/badge";
 import { ThemeButton } from "./theme-button";
 import AvatarWithLabel from "../ui/avatar-with-label";
-import { useMediaQuery } from "@/hooks/use-media-query";
 import AppDrawer from "./app-drawer";
 import AppSearchInput from "./app-search-input";
+import { useClientMediaQuery } from "@/hooks/use-client-media-query";
 
 const AppMenu = () => {
-  const isMobile = useMediaQuery("(max-width: 768px)");
+  const { isReady, queryMatches: isMobile } =
+    useClientMediaQuery("(max-width: 768px)");
+
+  if (!isReady && isMobile === null) return null; // prevents hydration mismatch
 
   return isMobile ? (
     <AppDrawer />

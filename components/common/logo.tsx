@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const Logo = () => {
   return (
-    <div>
+    <div className="shrink-0">
       <Image
         height={160}
         width={160}
