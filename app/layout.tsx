@@ -38,9 +38,11 @@ export default function RootLayout({
             enableSystem
             disableTransitionOnChange
           >
-            <Appbar />
-            <Navbar />
-            <div className="px-6 py-2">{children}</div>
+            <div className="sticky top-0 z-10 bg-background">
+              <Appbar />
+              <Navbar />
+            </div>
+            <div className="px-2 md:px-6 py-2 mt-2">{children}</div>
           </ThemeProvider>
         </QueryProvider>
       </body>

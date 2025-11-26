@@ -40,39 +40,45 @@ export const DASHBOARD_ANALYTICS = [
     { month: "Dec", vehicles: 26000, users: 6200, licenses: 650 },
 ];
 
-export const RECENT_VEHICLES = [
+export const DASHBOARD_RECENT_VEHICLES = [
     {
         id: 1,
         plate: "MH-12-AB-1234",
         owner: "Aarav Sharma",
         status: "Active",
-        date: "Today, 08:15",
+        date: "2025-11-25T08:15:23Z",
     },
     {
         id: 2,
         plate: "DL-08-CD-5678",
         owner: "Mahindra Bolero",
         status: "Active",
-        date: "Today, 09:30",
+        date: "2025-11-24T09:30:44Z",
     },
     {
         id: 3,
         plate: "KA-01-FF-9012",
         owner: "Aakash Leyland",
         status: "Inactive",
-        date: "Yesterday, 15:45",
+        date: "2025-11-24T15:45:10Z",
     },
     {
         id: 4,
         plate: "TN-22-GH-3456",
         owner: "Eicher Pro",
         status: "Active",
-        date: "Yesterday, 14:20",
+        date: "2025-11-22T14:20:57Z",
     },
-    { id: 5, plate: "GJ-18-UJ-7890", owner: "", status: "Active", date: "" },
+    {
+        id: 5,
+        plate: "GJ-18-UJ-7890",
+        owner: "",
+        status: "Active",
+        date: "2025-11-21T10:12:05Z",
+    },
 ];
 
-export const RECENT_TRANSACTIONS = [
+export const DASHBOARD_RECENT_TRANSACTIONS = [
     {
         id: 1,
         txn: "TXN-2024-10-1234",
@@ -80,7 +86,7 @@ export const RECENT_TRANSACTIONS = [
         type: "License Purchase",
         amount: 15000,
         status: "Completed",
-        date: "Today, 11:00",
+        date: "2025-02-05T11:00:12Z",
     },
     {
         id: 2,
@@ -89,7 +95,7 @@ export const RECENT_TRANSACTIONS = [
         type: "Subscription Renewal",
         amount: 25000,
         status: "Completed",
-        date: "Today, 10:30",
+        date: "2025-02-04T10:30:33Z",
     },
     {
         id: 3,
@@ -98,7 +104,7 @@ export const RECENT_TRANSACTIONS = [
         type: "License Purchase",
         amount: 8500,
         status: "Pending",
-        date: "Yesterday, 18:20",
+        date: "2024-12-21T18:20:14Z",
     },
     {
         id: 4,
@@ -107,121 +113,118 @@ export const RECENT_TRANSACTIONS = [
         type: "Add-on Features",
         amount: 5000,
         status: "Completed",
-        date: "Yesterday, 16:45",
+        date: "2024-12-22T16:45:55Z",
     },
 ];
 
-export const RECENT_USERS = [
+export const DASHBOARD_RECENT_USERS = [
     {
         id: 1,
         name: "Aarav Sharma",
         email: "aarav.sharma@email.com",
-        date: "Today, 09:22",
+        date: "2025-02-01T09:22:01Z",
     },
     {
         id: 2,
         name: "Maya Rao",
         email: "maya.rao@email.com",
-        date: "Today, 14:10",
+        date: "2025-01-29T14:10:59Z",
     },
     {
         id: 3,
         name: "Ibrahim Khan",
         email: "ibrahim.k@email.com",
-        date: "Yesterday, 20:06",
+        date: "2024-12-30T20:06:42Z",
     },
     {
         id: 4,
         name: "Sophia Das",
         email: "sophia.d@email.com",
-        date: "Yesterday, 18:43",
+        date: "2024-12-27T18:43:19Z",
     },
     {
         id: 5,
         name: "Ethan Patel",
         email: "ethan.p@email.com",
-        date: "Oct 14, 09:33",
+        date: "2024-10-14T09:33:00Z",
     },
 ];
 
-export const VEHICLE_STATUS = {
+
+export const DASHBOARD_VEHICLE_STATUS = {
     vehicleStatus: [
         {
             label: "Running",
             count: 2986,
-            percentage: 26.61,
         },
         {
             label: "Stop",
             count: 111,
-            percentage: 0.99,
         },
         {
             label: "Not Working (48 hours)",
             count: 7194,
-            percentage: 64.08,
         },
         {
             label: "No Data",
             count: 935,
-            percentage: 8.33,
         },
     ],
     totalVehicles: 11226,
 };
 
-export const RECENT_NOTIFICATIONS = [
+export const DASHBOARD_RECENT_NOTIFICATIONS = [
     {
         title: "Device offline > 24h",
         description: "7 vehicles require attention",
-        time: "2025-11-24T12:00:00Z",
+        date: "2025-11-24T12:00:00Z",
     },
     {
         title: "New admin invited",
         description: "sofia.al@sample.com",
-        time: "2025-11-24T11:00:00Z",
+        date: "2025-11-24T11:00:00Z",
     },
     {
         title: "License quota nearing",
         description: "85% of quota consumed",
-        time: "2025-11-24T09:00:00Z",
+        date: "2025-11-24T09:00:00Z",
     },
     {
         title: "Report generated",
         description: "October Utilization PDF",
-        time: "2025-11-23T12:00:00Z",
+        date: "2025-11-23T12:00:00Z",
     },
     {
         title: "System maintenance",
         description: "Scheduled for Oct 26",
-        time: "2025-11-22T12:00:00Z",
+        date: "2025-11-22T12:00:00Z",
     },
 ];
 
-export const RECENT_USER_ACTIVITIES = [
+export const DASHBOARD_RECENT_USER_ACTIVITIES = [
     {
         user: "Aarav S.",
         action: "created geofence “Warehouse 7”",
-        time: "2025-11-24T08:12:00Z",
+        date: "2025-11-24T08:12:00Z",
     },
     {
         user: "Maya R.",
         action: "added 17 vehicles via CSV",
-        time: "2025-11-24T09:45:00Z",
+        date: "2025-11-24T09:45:00Z",
     },
     {
         user: "Ibrahim K.",
         action: "updated user profile #ID-183",
-        time: "2025-11-24T10:26:00Z",
+        date: "2025-11-24T10:26:00Z",
     },
     {
         user: "Sophia D.",
         action: "scheduled daily idle report",
-        time: "2025-11-24T11:29:00Z",
+        date: "2025-11-24T11:29:00Z",
     },
     {
         user: "Ethan P.",
         action: "exported monthly analytics",
-        time: "2025-11-24T12:55:00Z",
+        date: "2025-11-24T12:55:00Z",
     },
 ];

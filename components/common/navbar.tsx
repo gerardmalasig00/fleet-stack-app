@@ -2,7 +2,7 @@ import NavMenu from "./nav-menu";
 
 const Navbar = () => {
   return (
-    <div className="hidden md:block md:px-10 border border-x-0 shadow-sm">
+    <div className="hidden md:block md:px-6 border border-x-0 shadow-sm">
       <NavMenu />
     </div>
   );
